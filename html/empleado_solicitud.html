@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin</title>
+  <link rel="stylesheet" href="../css/estilo.css?>=1">
+</head>
+<body>
+  <header>
+    <h1>Sistema de Asistencia y Vacaciones</h1>
+    <nav>
+      <ul>
+        <li><a href="empleado.html">Inicio</a></li>
+        <li><a href="empleado_historial.html">Historiales</a></li>
+        <li><a href="empleado_solicitud.html">Solicitudes</a></li>
+        <li><a href="../index.html">Salir</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Solicitudes</h2>
+    <p>
+        En esta sección puedes enviar nuevas solicitudes de vacaciones o permisos de forma rápida y sencilla. Solo debes indicar las fechas en las que deseas ausentarte y el motivo. Una vez enviada, tu solicitud será revisada por el administrador y podrás consultar su estado (aprobada, pendiente o rechazada) en cualquier momento.
+    </p>
+
+     <form id="formSolicitud">
+      <label>Desde:</label><br>
+      <input type="date" id="desde"><br><br>
+
+      <label>Hasta:</label><br>
+      <input type="date" id="hasta"><br><br>
+
+      <label>Motivo:</label><br>
+      <input type="text" id="motivo"><br><br>
+
+      <input type="button" value="Enviar" id="btnEnviar" onclick="Enviar()">
+    </form>
+    
+    <br>
+
+    <h2>Historial de Solicitudes</h2>
+    <p>Consulte las solicitudes que ha enviado desde el sistema.</p>
+    <button onclick="cargarSolicitudes()">Ver Solicitudes</button><br>
+
+    <table border="1" id="tablaSolicitudes">
+      <tr>
+        <th>Desde</th>
+        <th>Hasta</th>
+        <th>Motivo</th>
+        <th>Estado</th>
+      </tr>
+    </table>
+  </main>
+
+  <footer>
+    <p>© 2025 Sistema de Gestión de Asistencia y Vacaciones</p>
+  </footer>
+
+  <script src="../js/empleado.js?>=1"></script>
+</body>
+</html>

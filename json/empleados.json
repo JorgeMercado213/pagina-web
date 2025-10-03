@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nombre": "Juan Perez",
+        "cedula": "1203048204",
+        "rol": "Empleado",
+        "estado": "activa"
+    },
+    {
+        "id": 2,
+        "nombre": "Maria Lopez",
+        "rol": "Gerente",
+        "cedula":"1158342567",
+        "estado": "activa"
+        
+    }
+]

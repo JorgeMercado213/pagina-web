@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "empleado": "Juan Perez",
+        "fecha": "2025-10-01",
+        "estado": "presente"
+    },
+    {
+        "id": 2,
+        "empleado": "Maria Lopez",
+        "fecha": "2025-10-01",
+        "estado": "presente"
+    }
+]

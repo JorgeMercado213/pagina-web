@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Asistencia y Vacaciones</h1>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <h2>Inicio de Sesion</h2>
+        <form>
+            <label for="usuario_txt">Usuario</label><br>
+            <input type="text" id="usuario_txt"><br>
+            <label for="contraseña_txt">Contraseña</label><br>
+            <input type="password" id="contraseña_txt"><br>
+            <label for="">Rol:</label><br>
+            <select id="rol">
+                <option value="">-- Selecciona tu rol --</option>
+                <option value="administrador">Administrador</option>
+                <option value="gerente">Gerente</option>
+                <option value="empleado">Empleado</option>
+            </select><br><br>
+
+            <input type="button" value="Ingresar" onclick="btnLogin()">
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 Sistema de Gestión de Asistencia y Vacaciones</p>
+    </footer>
+    <script src="../js/login.js"></script>
+</body>
+</html>

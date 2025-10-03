@@ -1,0 +1,14 @@
+{
+  "usuario": "juan",
+  "solicitudes": [
+    {"desde": "2025-11-01", 
+     "hasta": "2025-11-05", 
+     "motivo": "Vacaciones", 
+     "estado": "Aprobado"
+    },
+    {"desde": "2025-12-10",  
+     "hasta": "2025-12-12", 
+     "motivo": "Permiso personal", 
+     "estado": "Pendiente"}
+  ]
+}

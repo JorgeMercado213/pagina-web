@@ -1,0 +1,14 @@
+[
+    { 
+      "nombre": "Juan Pérez", 
+      "asistencias": 20, 
+      "vacaciones": 5, 
+      "pendientes": 1 
+    },
+    { 
+      "nombre": "María López", 
+      "asistencias": 18, 
+      "vacaciones": 7, 
+      "pendientes": 0 
+    }
+]

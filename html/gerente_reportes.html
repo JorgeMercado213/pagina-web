@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerente</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Asistencia y Vacaciones</h1>
+        <nav>
+            <ul>
+                <li><a href="gerente.html">Inicio</a></li>
+                <li><a href="gerente_reportes.html">Reportes</a></li>
+                <li><a href="gerente_estadisticas.html">Estadísticas</a></li>
+                <li><a href="../index.html">Salir</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Reportes</h2>
+        <section class="descripcion-reportes">
+            <p>
+                Aquí puedes ver un reporte general de todos los empleados, incluyendo su asistencia, vacaciones y estado de solicitudes.
+            </p>
+        </section>
+
+        <table id="tablaReportes" border="1">
+            <tr>
+                <th>Empleado</th>
+                <th>Asistencias</th>
+                <th>Vacaciones</th>
+                <th>Solicitudes Pendientes</th>
+            </tr>
+        </table>
+
+         <button onclick="cargarReportes()">Cargar Reporte</button>
+    </main>
+
+    <footer>
+        <p>© 2025 Sistema de Gestión de Asistencia y Vacaciones</p>
+    </footer>
+
+    <script src="../js/gerente.js?>=1"></script>
+</body>
+</html>

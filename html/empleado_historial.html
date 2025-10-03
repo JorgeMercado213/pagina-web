@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empleado</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Asistencia y Vacaciones</h1>
+    <nav>
+        <ul>
+            <li><a href="empleado.html">Inicio</a></li>
+            <li><a href="empleado_historial.html">Historiales</a></li>
+            <li><a href="empleado_solicitud.html">Solicitudes</a></li>
+            <li><a href="../index.html">Salir</a></li>
+
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+  <h2>Ver historial de Asistencia y Vacaciones</h2>
+  
+  <section class="descripcion-empleado">
+    <p>
+        En esta sección podrás consultar de forma sencilla toda tu información laboral relacionada con tu tiempo trabajado y tus permisos. Aquí verás un registro completo de tus asistencias: fechas, horas de entrada y salida, retrasos o ausencias. También encontrarás el historial de tus solicitudes de vacaciones: fechas solicitadas, estado (aprobado, pendiente o rechazado) y cualquier comentario del administrador.
+    </p>
+  </section>
+
+  <button onclick="cargarHistorial()">Ver Historial</button>
+
+<h2>Asistencias</h2>
+<table id="tablaAsistencias" border="1">
+    <tr>
+        <th>Fecha</th>
+        <th>Estado</th>
+    </tr>
+</table>
+
+<h2>Vacaciones</h2>
+<table id="tablaVacaciones" border="1">
+    <tr>
+        <th>Desde</th>
+        <th>Hasta</th>
+        <th>Estado</th>
+    </tr>
+</table>
+
+</main>
+
+    <footer>
+        <p>© 2025 Sistema de Gestión de Asistencia y Vacaciones</p>
+    </footer>
+    <script src="../js/empleado.js?>=1"></script>
+</body>
+</html>
